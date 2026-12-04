@@ -76,7 +76,7 @@ export default function AuthenticatedApp({
   onLogin,
 }: Props) {
   const [page, setPage] = useState<Page>("dashboard");
-  const [region, setRegion] = useState<ElectionRegion>("barmm");
+  const [region, setRegion] = useState<ElectionRegion>("batanes");
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [userMenuOpen, setUserMenuOpen] = useState(false);
   const [refreshKey, setRefreshKey] = useState(0);
